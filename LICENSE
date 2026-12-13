@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-------------------------------------------------------------------------------
-Third-party notice
-
-This software is an independent implementation by Level Up Inc. It is inspired
-by design principles discussed in the survey paper:
-
-  Ke Wang et al., "Coding2Anything: Code as an Interface for Generation",
-  arXiv:2612.11844, https://arxiv.org/abs/2612.11844
-
-The paper's authors are not authors of this software and do not endorse it.
-No text, code, figures or data from the paper are redistributed here; the
-paper remains under its own arXiv license terms. All fixture scenarios in this
-package are synthetic and were written by Level Up Inc.
