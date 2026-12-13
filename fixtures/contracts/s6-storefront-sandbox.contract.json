@@ -1,0 +1,77 @@
+{
+  "artifact_type": "html",
+  "brief": "Autumn collection section: hero + CTA, promo banner, 3 featured product cards, legal footer.",
+  "generator_language": "python",
+  "id": "s6-storefront-sandbox",
+  "limits": {
+    "cpu_s": 2,
+    "timeout_s": 3.0
+  },
+  "max_cost_usd": 0.0,
+  "max_repair_iterations": 2,
+  "requirements": [
+    {
+      "description": "exactly 3 product cards",
+      "id": "cards_3",
+      "kind": "element_count",
+      "params": {
+        "max": 3,
+        "min": 3,
+        "selector": "article.card"
+      }
+    },
+    {
+      "description": "every product image has alt text",
+      "id": "img_alt",
+      "kind": "attr_required",
+      "params": {
+        "attr": "alt",
+        "selector": "article.card img"
+      }
+    },
+    {
+      "description": "one h1, no skipped heading levels",
+      "id": "heading_order",
+      "kind": "heading_order",
+      "params": {
+        "max_h1": 1
+      }
+    },
+    {
+      "description": "WCAG AA text contrast",
+      "id": "cta_contrast",
+      "kind": "contrast_min",
+      "params": {
+        "ratio": 4.5
+      }
+    },
+    {
+      "description": "document language declared",
+      "id": "html_lang",
+      "kind": "attr_required",
+      "params": {
+        "attr": "lang",
+        "selector": "html"
+      }
+    },
+    {
+      "description": "CTA is a real link",
+      "id": "cta_link",
+      "kind": "attr_required",
+      "params": {
+        "attr": "href",
+        "selector": "a.cta"
+      }
+    },
+    {
+      "description": "shipping promo present",
+      "id": "shipping_note",
+      "kind": "text_present",
+      "params": {
+        "pattern": "Free shipping",
+        "scope": "div.promo-banner"
+      }
+    }
+  ],
+  "title": "Storefront featured section (synthetic brief)"
+}

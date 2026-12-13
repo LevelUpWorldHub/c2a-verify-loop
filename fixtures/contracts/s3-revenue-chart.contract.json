@@ -1,0 +1,59 @@
+{
+  "artifact_type": "svg",
+  "datasets": {
+    "monthly_revenue": [
+      {
+        "label": "Jan",
+        "value": 120
+      },
+      {
+        "label": "Feb",
+        "value": 150
+      },
+      {
+        "label": "Mar",
+        "value": 90
+      },
+      {
+        "label": "Apr",
+        "value": 180
+      }
+    ]
+  },
+  "generator_language": "python",
+  "id": "s3-revenue-chart",
+  "max_repair_iterations": 2,
+  "requirements": [
+    {
+      "id": "chart_bars_match_data",
+      "kind": "svg_bar_chart_matches",
+      "params": {
+        "bar_selector": "rect.bar",
+        "dataset": "monthly_revenue",
+        "label_selector": "text.label"
+      }
+    },
+    {
+      "id": "in_viewbox",
+      "kind": "svg_within_viewbox",
+      "params": {}
+    },
+    {
+      "id": "svg_aria",
+      "kind": "attr_required",
+      "params": {
+        "attr": "aria-label",
+        "selector": "svg"
+      }
+    },
+    {
+      "id": "svg_title",
+      "kind": "text_present",
+      "params": {
+        "pattern": "Monthly revenue",
+        "scope": "title"
+      }
+    }
+  ],
+  "title": "Monthly revenue bar chart (synthetic data)"
+}

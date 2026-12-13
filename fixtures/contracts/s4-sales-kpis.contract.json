@@ -1,0 +1,92 @@
+{
+  "artifact_type": "json",
+  "datasets": {
+    "orders": [
+      {
+        "day": "Mon",
+        "orders": 3,
+        "revenue": 120.5
+      },
+      {
+        "day": "Tue",
+        "orders": 2,
+        "revenue": 98.0
+      },
+      {
+        "day": "Wed",
+        "orders": 4,
+        "revenue": 143.25
+      },
+      {
+        "day": "Thu",
+        "orders": 3,
+        "revenue": 110.0
+      },
+      {
+        "day": "Fri",
+        "orders": 5,
+        "revenue": 187.5
+      }
+    ]
+  },
+  "generator_language": "python",
+  "id": "s4-sales-kpis",
+  "max_repair_iterations": 2,
+  "requirements": [
+    {
+      "id": "keys",
+      "kind": "json_keys_present",
+      "params": {
+        "paths": [
+          "total_revenue",
+          "total_orders",
+          "avg_daily_revenue",
+          "conversion_rate"
+        ]
+      }
+    },
+    {
+      "id": "total_revenue_matches",
+      "kind": "json_matches_computed",
+      "params": {
+        "dataset": "orders",
+        "field": "revenue",
+        "op": "sum",
+        "path": "total_revenue",
+        "tolerance": 0.001
+      }
+    },
+    {
+      "id": "total_orders_matches",
+      "kind": "json_matches_computed",
+      "params": {
+        "dataset": "orders",
+        "field": "orders",
+        "op": "sum",
+        "path": "total_orders",
+        "tolerance": 0.001
+      }
+    },
+    {
+      "id": "avg_matches",
+      "kind": "json_matches_computed",
+      "params": {
+        "dataset": "orders",
+        "field": "revenue",
+        "op": "mean",
+        "path": "avg_daily_revenue",
+        "tolerance": 0.001
+      }
+    },
+    {
+      "id": "conv_range",
+      "kind": "json_value_range",
+      "params": {
+        "max": 1,
+        "min": 0,
+        "path": "conversion_rate"
+      }
+    }
+  ],
+  "title": "Daily sales dashboard KPIs (synthetic data)"
+}
