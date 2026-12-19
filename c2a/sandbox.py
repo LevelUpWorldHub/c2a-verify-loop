@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Sandboxed execution of a generated candidate (Stage A input). Zero network, zero filesystem writes by design."""
 from __future__ import annotations
 

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Child process entry point. Runs generated Python under rlimits, an import allow-list and reduced builtins.
 
 NOT a hard security boundary (CPython cannot be sandboxed in-process). It is defense in depth on top of the

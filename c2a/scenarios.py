@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Eight deterministic dry-run scenarios. ALL DATA IS SYNTHETIC (invented products, numbers and copy).
 
 They are crafted to exercise each branch of the loop. Rates computed over them are properties of this fixture set,
