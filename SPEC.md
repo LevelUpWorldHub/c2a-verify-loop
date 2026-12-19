@@ -10,7 +10,7 @@ Project: Coding2Anything (item 3 of 7) | Stage 3 of 6 | Tracks: **Software/Produ
 | **[POLICY]** | A threshold or target set as policy by this OS. Not a measurement |
 
 ## 1. Deliverable
-**`c2a-verify-loop`**: a sandboxed "code-as-deliverable" generation loop with **post-execution requirement verification and bounded repair** for Level Up Inc. A structured brief becomes generated HTML or SVG storefront sections, charts and dashboard JSON; nothing is promoted because it *ran*, only because it *runs and meets every mandatory requirement*. **[PAPER]** execution is not task completion (Fig. 5 caption, Sec 4.2). **[OURS]** the concrete loop, contract schema, sandbox layers and promotion mechanics below.
+**`c2a-verify-loop`**: a sandboxed "code-as-deliverable" generation loop with **post-execution requirement verification and bounded repair** for Level Up World LLC A structured brief becomes generated HTML or SVG storefront sections, charts and dashboard JSON; nothing is promoted because it *ran*, only because it *runs and meets every mandatory requirement*. **[PAPER]** execution is not task completion (Fig. 5 caption, Sec 4.2). **[OURS]** the concrete loop, contract schema, sandbox layers and promotion mechanics below.
 
 Prototype: `prototype/` (stdlib-only Python, dry-run by default, zero network calls, 154 tests). Not wired to any LLM and not wired to Wondelle.store.
 
@@ -102,7 +102,7 @@ Definitions follow **[PAPER]** Sec 4.1 (unit = task; acceptance = (1/N) sum d_i 
 
 Dry-run numbers in `out/run/report.md` are **SYNTHETIC** (eight hand-built scenarios). They show the gap mechanism works (75.0% execute vs 12.5% truly pass on first attempt in those fixtures); they predict nothing about a real generator.
 
-## 9. Operational playbook (Level Up Inc)
+## 9. Operational playbook (Level Up World LLC)
 1. **Author the contract first.** A human writes or approves requirements (and at least one holdout and one `keep` requirement for revisions) *before* generation. No contract, no run.
 2. **Tier by blast radius.** Tier 0: local files only (this prototype). Tier 1: staged preview, human click to publish. Tier 2: auto-publish (not authorised; needs explicit owner approval per asset class).
 3. **Audit sampling.** Human-review a sample of promoted artifacts each week; log disagreements as K2 escapes and add a requirement or holdout for each one.

@@ -2,7 +2,7 @@
 
 A sandboxed "code-as-deliverable" generation loop with **post-execution requirement verification and bounded repair**. A structured contract (the machine-checkable definition of "done") goes to a generator; each candidate runs in a restricted subprocess; an **execution gate** (Stage A) checks that it ran and produced a parseable artifact; an independent **requirement verifier** (Stage B) checks every mandatory requirement, including protected ("keep") requirements and holdout checks. Failures feed requirement-indexed feedback into a bounded repair loop. Accepted artifacts are promoted to a local store with a diff and history; exhausted tasks roll back so the previous version stays live.
 
-The design principle comes from the survey *Coding2Anything: Code as an Interface for Generation* (arXiv:2612.11844): successful execution is not the same as task completion. This package is an independent implementation by Level Up Inc and is not affiliated with the paper's authors.
+The design principle comes from the survey *Coding2Anything: Code as an Interface for Generation* (arXiv:2612.11844): successful execution is not the same as task completion. This package is an independent implementation by Level Up World LLC and is not affiliated with the paper's authors.
 
 ## Status
 - Python 3 standard library only (tested on Python 3.13). No third-party dependencies.
@@ -53,7 +53,7 @@ python3 c2a_loop.py run --mode live                    # refused, exit 5
 The in-process CPython hardening (AST screen, import allow-list, reduced builtins, rlimits, timeout) is defence in depth, **not a security boundary**. Do not run untrusted or LLM-generated code with this package without an OS-level sandbox (container or microVM, no network, read-only root, non-root user).
 
 ## License and citation
-MIT License, Copyright (c) 2026 Level Up Inc. See `LICENSE`, which includes a third-party notice.
+MIT License, Copyright (c) 2026 Level Up World LLC See `LICENSE`, which includes a third-party notice.
 
 If you discuss the underlying idea, please cite:
 > Ke Wang et al. *Coding2Anything: Code as an Interface for Generation.* arXiv:2612.11844. https://arxiv.org/abs/2612.11844

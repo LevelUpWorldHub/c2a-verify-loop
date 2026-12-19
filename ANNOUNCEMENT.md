@@ -1,6 +1,6 @@
 # c2a-verify-loop v0.1.0 (draft announcement)
 
-Level Up Inc is releasing c2a-verify-loop v0.1.0, an offline prototype that checks generated code deliverables against what they were actually asked to do.
+Level Up World LLC is releasing c2a-verify-loop v0.1.0, an offline prototype that checks generated code deliverables against what they were actually asked to do.
 
 Inspired by the Coding2Anything survey (arXiv:2612.11844), which argues that successful execution does not establish task success, the loop takes a machine-checkable contract, runs each candidate in a restricted subprocess, and then applies an independent requirement verifier. Failed requirements feed a bounded repair loop. Accepted artifacts are promoted locally with a diff and history; tasks that cannot be fixed roll back to the previous version.
 
