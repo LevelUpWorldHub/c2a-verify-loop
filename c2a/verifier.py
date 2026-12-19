@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Two-stage verifier.
 
 Stage A  Execution gate: did it run, inside limits, and is the output a parseable artifact of the declared type?

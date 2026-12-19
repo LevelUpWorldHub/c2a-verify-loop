@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """c2a-verify-loop CLI. Dry-run by default; zero network calls; stdlib only.
 
   python3 c2a_loop.py run [--scenario all|s2|name] [--out out/run]
