@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """c2a-verify-loop: sandboxed code-as-deliverable generation with post-execution requirement verification.
 
 Stdlib only. Dry-run by default. No network code anywhere in this package.

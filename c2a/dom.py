@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Tiny deterministic DOM for HTML and SVG artifacts (stdlib only).
 
 Tags and attribute names are lower-cased so selectors are case-insensitive (viewBox -> viewbox).

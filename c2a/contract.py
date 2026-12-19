@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Deliverable contract: the machine-checkable definition of 'done' for one generated artifact."""
 from __future__ import annotations
 
