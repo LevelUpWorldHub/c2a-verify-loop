@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Candidate generators. All built-in generators are deterministic and offline.
 
 A generator proposes the next candidate from the contract and the previous attempt's requirement-indexed feedback

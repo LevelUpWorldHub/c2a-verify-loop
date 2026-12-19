@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Spec Contract -> Generator -> Sandbox -> Stage A -> Stage B -> Bounded Repair -> Promote | Rollback."""
 from __future__ import annotations
 

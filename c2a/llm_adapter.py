@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """LLM backend adapter. NO transport is implemented here: this package contains no network code.
 
 Live mode is refused unless an owner-issued L1 approval reference AND an injected backend are both supplied. Even then

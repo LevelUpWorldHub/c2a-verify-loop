@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Suite runner + JSON/Markdown report contrasting Execution Pass Rate with True Requirement Pass Rate."""
 from __future__ import annotations
 
